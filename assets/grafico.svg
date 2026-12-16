@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="498" viewBox="0 0 860 498">
+<rect width="860" height="498" fill="#23201c"/>
+<text x="430" y="38" text-anchor="middle" font-family="monospace" font-size="22" fill="#f2e8d5">ARA 782 · linhas examinadas antes × depois (escala log)</text>
+<rect x="250" y="52" width="18" height="12" fill="#c1440e"/><text x="274" y="63" font-family="monospace" font-size="13" fill="#f2e8d5">antes</text>
+<rect x="350" y="52" width="18" height="12" fill="#2a9d8f"/><text x="374" y="63" font-family="monospace" font-size="13" fill="#f2e8d5">depois</text>
+<text x="240" y="108" text-anchor="end" font-family="monospace" font-size="13" fill="#f2e8d5">OS1 pedidos</text>
+<rect x="250" y="92" width="270" height="15" fill="#c1440e"/>
+<text x="528" y="104" font-family="monospace" font-size="12" fill="#f2e8d5">4800</text>
+<rect x="250" y="112" width="152" height="15" fill="#2a9d8f"/>
+<text x="410" y="124" font-family="monospace" font-size="12" fill="#f2e8d5">118</text>
+<text x="240" y="162" text-anchor="end" font-family="monospace" font-size="13" fill="#f2e8d5">OS2 pedidos</text>
+<rect x="250" y="146" width="395" height="15" fill="#c1440e"/>
+<text x="653" y="158" font-family="monospace" font-size="12" fill="#f2e8d5">240000</text>
+<rect x="250" y="166" width="152" height="15" fill="#2a9d8f"/>
+<text x="410" y="178" font-family="monospace" font-size="12" fill="#f2e8d5">118</text>
+<text x="240" y="216" text-anchor="end" font-family="monospace" font-size="13" fill="#f2e8d5">OS3 clientes</text>
+<rect x="250" y="200" width="351" height="15" fill="#c1440e"/>
+<text x="609" y="212" font-family="monospace" font-size="12" fill="#f2e8d5">60000</text>
+<rect x="250" y="220" width="152" height="15" fill="#2a9d8f"/>
+<text x="410" y="232" font-family="monospace" font-size="12" fill="#f2e8d5">116</text>
+<text x="240" y="270" text-anchor="end" font-family="monospace" font-size="13" fill="#f2e8d5">OS4 produtos</text>
+<rect x="250" y="254" width="312" height="15" fill="#c1440e"/>
+<text x="570" y="266" font-family="monospace" font-size="12" fill="#f2e8d5">18000</text>
+<rect x="250" y="274" width="151" height="15" fill="#2a9d8f"/>
+<text x="409" y="286" font-family="monospace" font-size="12" fill="#f2e8d5">114</text>
+<text x="240" y="324" text-anchor="end" font-family="monospace" font-size="13" fill="#f2e8d5">OS5 clientes</text>
+<rect x="250" y="308" width="351" height="15" fill="#c1440e"/>
+<text x="609" y="320" font-family="monospace" font-size="12" fill="#f2e8d5">60000</text>
+<rect x="250" y="328" width="118" height="15" fill="#2a9d8f"/>
+<text x="376" y="340" font-family="monospace" font-size="12" fill="#f2e8d5">40</text>
+<text x="240" y="378" text-anchor="end" font-family="monospace" font-size="13" fill="#f2e8d5">OS6 itens_pedido</text>
+<rect x="250" y="362" width="430" height="15" fill="#c1440e"/>
+<text x="688" y="374" font-family="monospace" font-size="12" fill="#f2e8d5">720000</text>
+<rect x="250" y="382" width="147" height="15" fill="#2a9d8f"/>
+<text x="405" y="394" font-family="monospace" font-size="12" fill="#f2e8d5">100</text>
+<text x="240" y="432" text-anchor="end" font-family="monospace" font-size="13" fill="#f2e8d5">OS7 clientes</text>
+<rect x="250" y="416" width="135" height="15" fill="#c1440e"/>
+<text x="393" y="428" font-family="monospace" font-size="12" fill="#f2e8d5">68</text>
+<rect x="250" y="436" width="97" height="15" fill="#2a9d8f"/>
+<text x="355" y="448" font-family="monospace" font-size="12" fill="#f2e8d5">20</text>
+<text x="430" y="484" text-anchor="middle" font-family="monospace" font-size="12" fill="#b8a888">ganho total estimado 99.9% (8760.77 ms → 2.85 ms) · modelo local</text>
+</svg>

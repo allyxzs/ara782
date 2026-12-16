@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<rect width="160" height="160" rx="18" fill="#26221e"/>
+<circle cx="80" cy="80" r="46" fill="none" stroke="#c1440e" stroke-width="14" stroke-dasharray="18 11"/>
+<circle cx="80" cy="80" r="30" fill="#3a3f4a"/>
+<path d="M104 38a17 17 0 1 0 15 23L72 108l-12-12 47-47a17 17 0 0 0-3-11z" fill="#f2e8d5" stroke="#7a2a08" stroke-width="4"/>
+<text x="80" y="146" text-anchor="middle" font-family="monospace" font-size="19" font-weight="bold" fill="#f2e8d5">ARA 782</text>
+</svg>
