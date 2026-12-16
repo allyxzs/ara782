@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara782
+          python -m unittest discover -s tests -v
+          ./bin/ara782 demo
+          ./bin/ara782 grafico /tmp/ara782-grafico.svg
+          diff assets/grafico.svg /tmp/ara782-grafico.svg
+          ./bin/ara782 otimizar exemplo/consultas.sql
