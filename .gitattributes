@@ -1,0 +1,6 @@
+*.py linguist-language=Python linguist-detectable=true
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
